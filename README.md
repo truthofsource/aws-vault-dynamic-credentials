@@ -1,6 +1,6 @@
-# Dynamic Credentials with HashiCorp Vault
+# Dynamic Database Credentials and Lease Revocation with HashiCorp Vault
 
-[![Dynamic Credentials with HashiCorp Vault](docs/diagrams/architecture.png)](docs/diagrams/architecture.svg)
+[![Dynamic Database Credentials and Lease Revocation with HashiCorp Vault](docs/diagrams/architecture.png)](docs/diagrams/architecture.svg)
 
 [View SVG](docs/diagrams/architecture.svg) · [Download PNG](docs/diagrams/architecture.png) · [Edit in draw.io](docs/diagrams/architecture.drawio)
 
